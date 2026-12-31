@@ -41,6 +41,8 @@ bash setup.sh
 
 有 Chrome 或 Edge 时优先使用独立应用窗口；否则在默认浏览器（如 Safari）中打开。首次保存或读取 API 密钥时，macOS 可能提示授权 Python 访问登录钥匙串，请按需允许。密钥只存入系统钥匙串，配置文件仅保存随机引用。
 
+如需使用原生窗口，完成安装后在项目目录运行 `bash scripts/build_macos.sh`（需要 Xcode 命令行工具），然后双击 `dist/听桥.app`。请将应用保留在 dist 目录中，可拖到程序坞创建快捷方式。输入框支持通过「编辑」菜单或 ⌘C、⌘V、⌘X、⌘A 复制、粘贴、剪切和全选。更新源码后请重新构建并重启应用。
+
 若模型已手动放置，执行 `bash setup.sh --skip-model`。直接启动后端可使用 `.venv/bin/python app/server.py`，再打开 <http://127.0.0.1:19331>。当前提供源码启动方式，不包含签名、公证的 `.app` 或 `.dmg` 安装包。
 
 ### Windows

@@ -102,6 +102,8 @@ def main():
             time.sleep(.2)
         else:
             raise SystemExit('听桥服务启动超时，请查看 logs/server-error.log。')
+    if sys.platform == 'darwin' and '--server-only' in sys.argv:
+        return
     if focus_windows_app():
         return
     browser = find_browser()
